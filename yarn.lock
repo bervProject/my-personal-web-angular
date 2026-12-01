@@ -377,17 +377,17 @@
   dependencies:
     tslib "^2.3.0"
 
-"@azure/msal-browser@^5.16.0":
-  version "5.16.0"
-  resolved "https://registry.yarnpkg.com/@azure/msal-browser/-/msal-browser-5.16.0.tgz#96d5ea6caff4a382d1f5e903c99f01f5825fd6ba"
-  integrity sha512-Wc75FGnQgYpsm5jsOqn1H8AXsh8vXruA6vwip1nhjrJxwby7juxKAIVLr7csepmHiwdZGr6EwI5BlSc3PizEtQ==
+"@azure/msal-browser@^5.30.0":
+  version "5.30.0"
+  resolved "https://registry.yarnpkg.com/@azure/msal-browser/-/msal-browser-5.30.0.tgz#d957500f0fe1ec6d9667add89f404bcc0ce4b33b"
+  integrity sha512-o/ADxWxEFcVrE65a7ssOGuxnivq8lcy+2hSGlOOwtn0gGd6iiwl3q8/BMVRorYE81UB/r4B+8WGEUxWnqP7ryA==
   dependencies:
-    "@azure/msal-common" "16.11.0"
+    "@azure/msal-common" "16.17.0"
 
-"@azure/msal-common@16.11.0":
-  version "16.11.0"
-  resolved "https://registry.yarnpkg.com/@azure/msal-common/-/msal-common-16.11.0.tgz#7aae1b7443d7986db398e5ff7a5d78c51de1bec5"
-  integrity sha512-UikJOtMwkFpZNzTH6Dqk8UTUPbow15zH3e0UjGYZy69lYENW/S05gMLhbxI2eonz66uALhIljvhsSMEb6+O30g==
+"@azure/msal-common@16.17.0":
+  version "16.17.0"
+  resolved "https://registry.yarnpkg.com/@azure/msal-common/-/msal-common-16.17.0.tgz#3f2839a40b376a2f1a451fb35cab15fa89fb761a"
+  integrity sha512-rNvtEm7Axzj18neIk0C8kjr1ZXbJsHkWDqGedCfOiLVBjSCxWBcbJ26/I7g9owoeGKUoyrOgs73cIk7WxLd9qA==
 
 "@babel/code-frame@^7.0.0":
   version "7.29.0"
