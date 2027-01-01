@@ -427,15 +427,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@azure/msal-angular@npm:^6.4.0":
-  version: 6.4.0
-  resolution: "@azure/msal-angular@npm:6.4.0"
+"@azure/msal-angular@npm:^6.4.1":
+  version: 6.4.1
+  resolution: "@azure/msal-angular@npm:6.4.1"
   dependencies:
     tslib: "npm:^2.3.0"
   peerDependencies:
-    "@azure/msal-browser": ^5.31.0
+    "@azure/msal-browser": ^5.32.0
     rxjs: ^7.4.0
-  checksum: 10c0/e546c579574b8d47b8f1998d249b300fbe91b76d952c02ceef113c6c6e7232cb659c863e969b793a079e71bec58f83ee7c68463e69480289bf5e59563123ec70
+  checksum: 10c0/a64fe7bf3959b874b5031f59fc4d0984fc54780882ce30e41a9ddbe23a0da4bc4f1f979ecc3e6eb6f3b1293c4a76b4c8c3236b6633343659f20eb0ab5794372e
   languageName: node
   linkType: hard
 
@@ -7541,7 +7541,7 @@ __metadata:
     "@angular/platform-browser": "npm:^22.3.3"
     "@angular/platform-browser-dynamic": "npm:^22.3.3"
     "@angular/router": "npm:^22.3.3"
-    "@azure/msal-angular": "npm:^6.4.0"
+    "@azure/msal-angular": "npm:^6.4.1"
     "@azure/msal-browser": "npm:^5.31.2"
     "@types/jasmine": "npm:^6.0.0"
     "@types/node": "npm:^26.6.12"
